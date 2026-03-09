@@ -8,6 +8,10 @@ TagManager:
   - Collectable
   - Danger
   - FinJeu
+  - Bonhomme
+  - Portail
+  - Obstacle
+  - ZoneVictoire
   layers:
   - Default
   - TransparentFX

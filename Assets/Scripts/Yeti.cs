@@ -4,8 +4,11 @@ using UnityEngine.UIElements;
 public class Yeti : MonoBehaviour
 {
     private GameObject skieur;
+    
     private Rigidbody2D rb;
+
     private Transform visuel;
+
     public float vitesse;
 
     private void Start()
